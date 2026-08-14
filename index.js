@@ -17,6 +17,7 @@ function getButtonVal(value) {
 		counter = 0;
 		currentstring = "";
 		currentinput = "";
+		document.getElementById("displaytext").textContent = ""
 		document.getElementById("numbera").textContent = ""
 		document.getElementById("operator").textContent = ""
 		document.getElementById("numberb").textContent = ""
